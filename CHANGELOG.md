@@ -1,5 +1,8 @@
 # Changelog
 
+## [v0.3.1](https://github.com/sacloud/iam-api-go/compare/v0.3.0...v0.3.1) - 2026-08-03
+- update README for repository transition by @shyouhei in https://github.com/sacloud/iam-api-go/pull/88
+
 ## [v0.3.0](https://github.com/sacloud/iam-api-go/compare/v0.2.0...v0.3.0) - 2026-04-13
 - IAM API v1.3.0 by @yamamoto-febc in https://github.com/sacloud/iam-api-go/pull/70
 - go: bump github.com/ogen-go/ogen from 1.18.0 to 1.20.2 by @dependabot[bot] in https://github.com/sacloud/iam-api-go/pull/68
